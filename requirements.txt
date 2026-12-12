@@ -1,0 +1,11 @@
+torch
+torchvision
+numpy>=2.0
+medmnist
+scikit-learn
+matplotlib
+paho-mqtt>=2.0
+ipython
+aquarel
+opacus
+cryptography

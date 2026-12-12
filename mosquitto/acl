@@ -1,0 +1,12 @@
+user server
+topic write fl/global
+topic write fl/final
+topic write fl/done
+topic read fl/update/+
+topic read fl/report/+
+
+pattern read fl/global
+pattern read fl/final
+pattern read fl/done
+pattern write fl/update/%u
+pattern write fl/report/%u

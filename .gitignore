@@ -1,0 +1,6 @@
+certs/
+.venv/
+__pycache__/
+.DS_Store
+.vscode/
+*.code-workspace
