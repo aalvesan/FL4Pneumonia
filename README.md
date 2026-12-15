@@ -1,10 +1,12 @@
 # FL4Pneumonia
 
-Federated learning for pneumonia detection on chest X-rays: three simulated hospitals train one
-shared CNN with FedAvg. Data stays local at each site.
-The training images of [PneumoniaMNIST](https://medmnist.com/) are split across the hospitals with
-deliberately different shares of pneumonia cases. All messages go through an MQTT broker
+This repo is a small exercise on FL for pneumonia detection on chest X-rays. 
+Three simulated hospitals train one shared CNN with FedAvg, and the corresponding data stays local at each site.
+The training images of [PneumoniaMNIST](https://medmnist.com/) are split across the sites with
+deliberately different shares of pneumonia cases. 
+The communication between server and clients is implemented through a MQTT broker
 ([Mosquitto](https://mosquitto.org/)).
+A schematic of the project setup is found below.
 
 ![A server and three hospitals exchange model weights through an MQTT broker over mutual TLS. The X-rays stay at each hospital, which trains with differential privacy and sends back masked weights](figures/setup.png)
 
